@@ -8,6 +8,7 @@
     <artifactId>minecraft-dawn-data</artifactId>
     <version>1.0.0</version>
     <packaging>pom</packaging>
+    <description>Records Dawn's sign-in and cosmetics, and plays them back to test games.</description>
 
     <!-- replay-agent first: dawn-replay's end-to-end test runs a game-like JVM with the packaged agent. -->
     <modules>
