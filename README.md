@@ -1,6 +1,6 @@
 # minecraft-dawn-data
 
-Test data for [Prometheus' Dawn patch](https://github.com/prometheusreengineering/minecraft-dawn), kept up to date by a
+Data for [Prometheus' Dawn patch](https://github.com/prometheusreengineering/minecraft-dawn), kept up to date by a
 job that runs several times a day.
 
 [![Record](https://img.shields.io/github/actions/workflow/status/prometheusreengineering/minecraft-dawn-data/record.yml?branch=main&style=for-the-badge&label=Record)](https://github.com/prometheusreengineering/minecraft-dawn-data/actions/workflows/record.yml)
@@ -35,9 +35,8 @@ job that runs several times a day.
 6. The recording, `dawn-replay.jar`, `replay-agent.jar` and `manifest.json` replace the single commit on `snapshot`.
 7. New and changed catalog entries go into `cosmetics.json` on main.
 
-If two runs in a row fail, the Alert job opens a "Recording is failing" issue (one at a time; a single failure is
-usually a blip, like Maven Central rate-limiting the runner); the next successful run closes it. The issue lists the
-usual causes.
+If two runs in a row fail, the Alert job opens a "Recording is failing" issue, which lists the usual causes. The next
+successful run closes it.
 
 **What the recording keeps:** what a replayed wardrobe needs: the profile, the catalog and Dawn Loader's manifest (the
 same for every account), the owned and equipped cosmetics, the loadout change, and the websocket's welcome and wardrobe
