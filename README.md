@@ -3,9 +3,9 @@
 Data for [Prometheus' Dawn patch](https://github.com/prometheusreengineering/minecraft-dawn), kept up to date by a
 job that runs several times a day.
 
-[![Record](https://raw.githubusercontent.com/prometheusreengineering/.github/badges/minecraft-dawn-data/record.svg)](https://github.com/prometheusreengineering/minecraft-dawn-data/actions/workflows/record.yml)
-[![Build](https://raw.githubusercontent.com/prometheusreengineering/.github/badges/minecraft-dawn-data/build.svg)](https://github.com/prometheusreengineering/minecraft-dawn-data/actions/workflows/build.yml)
-[![Discord](https://raw.githubusercontent.com/prometheusreengineering/.github/badges/discord.svg)](https://discord.gg/BFDWmPfmXg)
+[![Record](https://img.shields.io/github/actions/workflow/status/prometheusreengineering/minecraft-dawn-data/record.yml?branch=main&style=for-the-badge&label=Record)](https://github.com/prometheusreengineering/minecraft-dawn-data/actions/workflows/record.yml)
+[![Build](https://img.shields.io/github/actions/workflow/status/prometheusreengineering/minecraft-dawn-data/build.yml?branch=main&style=for-the-badge&label=Build)](https://github.com/prometheusreengineering/minecraft-dawn-data/actions/workflows/build.yml)
+[![Discord](https://img.shields.io/discord/1197794960985043034?style=for-the-badge&label=Discord&color=rgb(88%2C%20101%2C%20242)%20)](https://discord.gg/BFDWmPfmXg)
 
 - **[`cosmetics.json`](cosmetics.json)**: every cosmetic Dawn's catalog has ever listed, by id, as Dawn describes it.
   Each recording adds the new ones; one Dawn stops listing stays, so the patch can still offer it.
