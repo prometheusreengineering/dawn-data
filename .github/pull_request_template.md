@@ -17,5 +17,5 @@ scripts/replay.sh), and on which Java. Recording with the account only runs in C
 - [ ] `Sanitizer` is still an allowlist, and `Sanitizer.check` isn't loosened.
 - [ ] `replay-agent` code stays Java 8 (Java 9+ API only in `ReplayResolverProvider`).
 - [ ] No raw recording, token or account data is committed.
-- [ ] I followed the [AI policy](https://github.com/prometheusreengineering/minecraft-dawn-data/blob/main/CONTRIBUTING.md#ai): I wrote or understand every line, and I'm the one discussing
+- [ ] I followed the [AI policy](https://github.com/prometheusreengineering/dawn-data/blob/main/CONTRIBUTING.md#ai): I wrote or understand every line, and I'm the one discussing
       this PR.

@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-Recorder, publishing filter and replay for the Prometheus Dawn patch (`prometheusreengineering/minecraft-dawn`). Read
+Recorder, publishing filter and replay for the Prometheus Dawn patch (`prometheusreengineering/dawn`). Read
 `README.md` (what's published and how) and `CONTRIBUTING.md` (how Dawn is redirected, recorded, filtered and replayed)
 first. Every patch's data repository follows the same model
 ([.github](https://github.com/prometheusreengineering/.github)'s GUIDELINES.md, "Recorded sessions"); the shared steps

@@ -2,11 +2,11 @@ name: Build
 
 # Builds and unit-tests replay-agent and dawn-replay, on pull requests and pushes to main. No secrets, no environment
 # and no game, so pull requests (forks too) need no approval. Recording (with the account) only runs from main, in
-# record.yml. The same layout as minecraft-essential-data's build.yml.
+# record.yml. The same layout as essential-data's build.yml.
 on:
   push:
     branches: [main]
-    # The patches' list (minecraft-essential's verity.yml).
+    # The patches' list (essential's verity.yml).
     paths-ignore: &unaffected
       # Nothing the build or the game run reads: docs, git and GitHub settings, and local development setup (IntelliJ,
       # Nix, direnv). Not .gitattributes, which changes the checkout's line endings.
