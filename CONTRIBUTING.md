@@ -99,8 +99,7 @@ Publishing the snapshot, the cosmetics list and the issue are `recording.py`, in
 
 It needs the `verity-account` environment, with deployment branches limited to main and the test account's
 `VERITY_MSA_REFRESH_TOKEN` (`verity account ci-token <name>`). The test account must own a Dawn cosmetic, or wear one.
-The raw recording and the recorder's log never leave the runner. The Verity report it uploads holds the game's logs, as
-essential-data's does.
+The raw recording, the recorder's log and the Verity report, whose game logs name the account, never leave the runner.
 
 ### Publishing
 
